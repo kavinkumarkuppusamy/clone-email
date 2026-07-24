@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Clone Email</title>
+  <link rel="stylesheet" href="taskpane.css"/>
+  <script src="https://appsforoffice.microsoft.com/lib/1.1/hosted/office.js"></script>
+</head>
+<body>
+  <div id="container">
+    <h1>Clone Email</h1>
+    <p id="description">
+      Click the button below to clone this email as a new draft. Date references in the subject and body will be shifted to maintain the same relative difference from today.
+    </p>
+
+    <div id="status" class="hidden"></div>
+
+    <button id="clone-btn" type="button" disabled>Clone Email</button>
+  </div>
+
+  <script src="clone.js"></script>
+</body>
+</html>
